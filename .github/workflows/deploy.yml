@@ -29,9 +29,13 @@ jobs:
         uses: actions/configure-pages@v3
       - uses: actions/setup-node@v4
         with:
-          node-version: 18.x
+          node-version: 22.x
+      # Pinned, so that a merge changes the site only where the book changed.
+      # 1.10.1 built the site deployed on 2026-07-21. Keep it the same as in
+      # validate.yml. Before moving it, or the theme (`site.template` in
+      # myst.yml), compare a build with the live site.
       - name: Install MyST Markdown
-        run: npm install -g mystmd
+        run: npm install -g mystmd@1.10.1
       - name: Build HTML Assets
         run: myst build --html
       - name: Upload artifact
