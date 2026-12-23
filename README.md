@@ -33,7 +33,7 @@ This repository contains:
 ### Prerequisites
 
 - [uv](https://docs.astral.sh/uv/) (Python package manager)
-- [MyST](https://mystmd.org/) (`npm install -g mystmd`)
+- [MyST](https://mystmd.org/) (`npm install -g mystmd@1.10.1`, the version that builds the site)
 
 ### Setup
 

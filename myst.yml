@@ -33,6 +33,9 @@ project:
           title: "7 Applications"
 
 site:
-  template: book-theme
+  # book-theme 1.3.1 (2026-06-04), the theme of the site deployed on 2026-07-21.
+  # Pinned to its commit, as upstream has no release tags: `template: book-theme`
+  # takes the latest theme at every build.
+  template: https://github.com/myst-templates/book-theme/archive/45706bcb9ac02b6713270785e3fc22eda348ed3b.zip
   options:
     base_url: /book-sargent-1993-bounded-rationality-in-macro
